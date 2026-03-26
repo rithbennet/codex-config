@@ -1,0 +1,21 @@
+# Declarative MCP inventory.
+# This file is the tracked source of truth, but this first pass does not automatically
+# register these entries with the Codex CLI.
+
+[[servers]]
+name = "example-stdio"
+transport = "stdio"
+command = "npx"
+args = ["-y", "@example/mcp-server"]
+description = "Placeholder stdio MCP server example."
+enabled_by_default = false
+
+[servers.env]
+EXAMPLE_API_KEY = "${EXAMPLE_API_KEY}"
+
+[[servers]]
+name = "example-http"
+transport = "http"
+url = "http://127.0.0.1:3000/mcp"
+description = "Placeholder HTTP MCP server example."
+enabled_by_default = false

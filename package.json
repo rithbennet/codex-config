@@ -1,0 +1,19 @@
+{
+  "name": "codex-config-hub",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "codex:link": "tsx ./bootstrap/codex-link.ts",
+    "codex:doctor": "tsx ./bootstrap/codex-doctor.ts",
+    "codex:env": "tsx ./bootstrap/load-secrets.example.ts"
+  },
+  "dependencies": {
+    "effect": "^3.18.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  }
+}

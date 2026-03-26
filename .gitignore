@@ -1,0 +1,13 @@
+.DS_Store
+
+# Codex local-only overrides and secrets
+codex/config.local.toml
+bootstrap/*.local.sh
+bootstrap/*.local.ts
+
+# Node artifacts
+node_modules/
+
+# Common local artifacts
+*.log
+*.tmp

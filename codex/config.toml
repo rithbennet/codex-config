@@ -1,0 +1,17 @@
+# Shared canonical Codex config for this repository.
+# Keep this file portable and free of machine-specific absolute paths.
+
+[profile]
+name = "shared"
+
+[projects]
+trust = "manual"
+
+[mcp]
+# Tracked source of truth lives in codex/mcp/servers.toml.
+# Registration into live Codex MCP entries is documented, not automated, in this first pass.
+manifest = "./mcp/servers.toml"
+
+[env]
+# Optional shared placeholders. Real values should be sourced from the shell.
+OPENAI_API_KEY = "${OPENAI_API_KEY}"

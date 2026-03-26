@@ -1,0 +1,10 @@
+# Copy to codex/config.local.toml for machine-specific overrides.
+# This file is intentionally not used directly by bootstrap and should remain untracked.
+
+# Example overrides:
+#
+# [projects]
+# trust = "always"
+#
+# [env]
+# OPENAI_API_KEY = "${OPENAI_API_KEY}"
